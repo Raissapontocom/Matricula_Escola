@@ -6,7 +6,7 @@
 
 
 
-Este projeto foi desenvolvido como atividade prática da disciplina de Desenvolvimento Web com Java, utilizando o padrão de arquitetura MVC (Model-View-Controller).
+Este projeto foi desenvolvido como atividade prática da disciplina de Aplicações para a Internet, utilizando o padrão de arquitetura MVC (Model-View-Controller).
 
 
 
@@ -278,9 +278,9 @@ Responsável pela camada intermediária entre Controller e DAO.
 
 
 
-\* Fulano de tal 1
+\* Raissa Freitas Alves - 5168410
 
-\* Nome do Integrante 2
+\* Arthur Nascimento Crosara - 5167868
 
 
 
